@@ -1,5 +1,5 @@
 # Core browser automation
-nodriver>=0.50.3
+nodriver>=0.50.99
 
 # Database
 sqlalchemy[asyncio]>=2.1.4
