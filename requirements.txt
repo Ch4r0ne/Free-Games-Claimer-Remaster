@@ -2,7 +2,7 @@
 nodriver>=0.50.3
 
 # Database
-sqlalchemy[asyncio]>=2.1.4
+sqlalchemy[asyncio]>=2.1.9
 aiosqlite>=0.22.1
 
 # Notifications
